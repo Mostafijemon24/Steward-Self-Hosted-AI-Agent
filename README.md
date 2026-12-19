@@ -275,8 +275,8 @@ Captured by the end-to-end test `e2e/agent-flow.mjs` against a local test site, 
 Requirements: [Docker](https://docs.docker.com/get-docker/) with Docker Compose v2, and Git.
 
 ```bash
-git clone https://github.com/Mostafijemon24/Live-Agent.git
-cd Live-Agent
+git clone https://github.com/Mostafijemon24/Steward-Self-Hosted-AI-Agent.git
+cd Steward-Self-Hosted-AI-Agent
 cp .env.example .env
 ```
 
@@ -441,7 +441,7 @@ Development emails are written to `api/var/mail-outbox/`.
    ```
 4. **Get the code**:
    ```bash
-   git clone https://github.com/Mostafijemon24/Live-Agent.git /opt/live-agent
+   git clone https://github.com/Mostafijemon24/Steward-Self-Hosted-AI-Agent.git /opt/live-agent
    cd /opt/live-agent
    cp .env.example .env
    nano .env
@@ -696,3 +696,20 @@ Only if your administrator configured an <i>external</i> model — the app says 
 | [LICENSE](LICENSE) | MIT license |
 
 **License:** [MIT](LICENSE) © 2026 Mostafijemon24 — free to use, modify and distribute, including commercially, as long as the copyright notice is kept. Provided "as is", without warranty.
+
+---
+
+<div align="center">
+
+### Author
+
+**Md Mostafijur Rahman (Mostafij Emon)**<br>
+Lead Website Designer &amp; full-stack developer · Dhaka, Bangladesh
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-mostafijemon.com-0D152C?style=flat-square)](https://mostafijemon.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Mostafijemon24-181717?style=flat-square&logo=github)](https://github.com/Mostafijemon24)
+[![Email](https://img.shields.io/badge/Email-hello%40mostafijemon.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hello@mostafijemon.com)
+
+If this project is useful to you, please give it a ⭐. It helps other people find it.
+
+</div>

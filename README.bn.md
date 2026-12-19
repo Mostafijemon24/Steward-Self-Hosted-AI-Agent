@@ -284,8 +284,8 @@ MODEL_PROVIDER_LABEL=OpenRouter
 যা লাগবে: [Docker](https://docs.docker.com/get-docker/) (Docker Compose v2 সহ) এবং Git।
 
 ```bash
-git clone https://github.com/Mostafijemon24/Live-Agent.git
-cd Live-Agent
+git clone https://github.com/Mostafijemon24/Steward-Self-Hosted-AI-Agent.git
+cd Steward-Self-Hosted-AI-Agent
 cp .env.example .env
 ```
 
@@ -402,7 +402,7 @@ npm run dev          # http://localhost:3000
    ```
 4. **কোড নামান**:
    ```bash
-   git clone https://github.com/Mostafijemon24/Live-Agent.git /opt/live-agent
+   git clone https://github.com/Mostafijemon24/Steward-Self-Hosted-AI-Agent.git /opt/live-agent
    cd /opt/live-agent
    cp .env.example .env
    nano .env
