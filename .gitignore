@@ -5,3 +5,5 @@ backups/
 
 # load-test session cookies (never commit)
 perf/.sessions.json
+
+__pycache__/
